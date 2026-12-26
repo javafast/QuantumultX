@@ -15,7 +15,7 @@
  */
 
 const TARGET = "202608";   // ← 目标账期：8 月。改月份只改这一行
-
+console.log('进来了')
 try {
   const body = JSON.parse($response.body);
 
